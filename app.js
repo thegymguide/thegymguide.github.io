@@ -323,9 +323,9 @@ function startLine(x){if(!LIFT[x.n])return[];const b=el('button',{className:'lin
 
 /* lock: details open after the visitor pastes the link to the post about this site.
    id: the number at the end of the post link. While it is empty, any post of this account opens the site. */
-const POST={user:'genneelcool',id:'2138638101677293645'};   // since 2026-12-31
+const POST={user:'x4zer',id:'2138974697672839619'};   // since 2027-01-01
 // people who unlocked the site with the earlier posts stay in; their links are not accepted any more
-const BEFORE=['2137663844956680482','2137921587777056894','2138296281017528360','2138396510911902110'];
+const BEFORE=['2137663844956680482','2137921587777056894','2138296281017528360','2138396510911902110','2138638101677293645'];
 let opened=store.get('open',''),after=null;const isOpen=()=>opened===(POST.id||'any')||BEFORE.includes(opened);
 // what the lock window says and shows: a piece of the real page behind it
 const PEEK={week:['Open your week','A training plan for the days you pick, with exercises, sets and reps. You can print it.'],prog:['Open your progress','Write down your sets and see on a chart how much stronger you got.'],fit:['Open your dumbbells','Enter your weight and height. You get the three pairs to take and a starting weight for each exercise.'],info:['Open the details','Technique, equipment and a video for each exercise, and the full recipe for each meal.']};
